@@ -79,3 +79,32 @@ KAT + OG for Cooper Flagg (Bryan) adds +0.87 playoff categories but costs regula
 ## Bottom line
 
 You're 1st with the best underlying team, and the two bad weeks were Luka/Kawhi/Powell absences plus a 1-assist loss. Clear the Kawhi IR issue, swap Powell for a streamer, and pitch Juno on Amen Thompson.
+
+## Is the schedule the problem? (checked against Weeks 1-8 game logs; script: `analysis/schedule_fit.py`)
+
+**Games lost to a full lineup** (your player played but sat on the bench because all 10 slots were full): **1.8 a week**. That's the same as SS and about league average.
+
+**Games started per week:** 37.1, 4th in the league. SS leads with 40.9.
+
+**Recent weekly starts vs league average:**
+
+| Week | Yours | League average | Why |
+|---|---|---|---|
+| 6 | 33 | 35.8 | Thanksgiving |
+| 7 | 30 | 31.1 | |
+| 8 | 27 | 27.0 | NBA Cup |
+
+The whole league dropped in those weeks, so you were about average. Your own drop also came from injured players occupying roster spots: Luka, Kawhi, Powell, Mobley.
+
+**Your roster is already spread out:** 15 players on 14 NBA teams. NBA game days come from arena and TV availability, not divisions. Wednesday is the busy night (about 8 games); Tuesday and Saturday are lightest (about 6.5).
+
+**For the rest of the season, the NBA team barely matters:**
+- Every team's games land on your open days 88-93% of the time.
+- Fully healthy, your roster projects the most starts in the league (about 43.6 a week).
+
+**Real fixes:**
+1. Keep 1-2 roster spots for streaming. Fill them from OUT players with no return date (Powell now; Kawhi until about Dec 26).
+2. Set lineups every day. On **Nov 1 no starters were set**: Luka (45/15/6), Podziemski and Pritchard all sat on the bench.
+3. In the playoffs, add for schedule:
+   - DAL, PHX and MEM play 12 games in weeks 20-22; CLE plays only 9.
+   - Your thinnest playoff days: Mar 15, Mar 18 and Mar 26 (6+ open slots each).
