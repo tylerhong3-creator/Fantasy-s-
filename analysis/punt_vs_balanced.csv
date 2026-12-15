@@ -1,12 +1,12 @@
 strategy,moves,exp_cats_per_reg_week,exp_cats_per_playoff_week,matchup_win_pct,punted_cat_win_pct
-Current roster (no moves),,5.149,4.594,0.676,
-Balanced (best 2 waiver moves for all 9 cats),add Tobias Harris / drop Jusuf Nurkic; add Collin Gillespie / drop Dillon Brooks,5.298,4.758,0.710,
-Punt PTS (best 2 waiver moves ignoring PTS),add Collin Gillespie / drop Norman Powell; add Tobias Harris / drop Dillon Brooks,5.202,4.712,0.697,0.336
-Punt REB (best 2 waiver moves ignoring REB),add CJ McCollum / drop Jusuf Nurkic; add Collin Gillespie / drop Dillon Brooks,5.219,4.740,0.691,0.744
-Punt AST (best 2 waiver moves ignoring AST),add Brook Lopez / drop Jusuf Nurkic; add Tobias Harris / drop Payton Pritchard,5.250,4.707,0.704,0.323
-Punt STL (best 2 waiver moves ignoring STL),add Brook Lopez / drop Jusuf Nurkic; add CJ McCollum / drop Norman Powell,5.141,4.787,0.672,0.574
-Punt BLK (best 2 waiver moves ignoring BLK),add Collin Gillespie / drop Jusuf Nurkic; add Tobias Harris / drop Dillon Brooks,5.298,4.758,0.710,0.716
-Punt 3PM (best 2 waiver moves ignoring 3PM),add Tobias Harris / drop Dillon Brooks; add Tre Jones / drop Norman Powell,5.174,4.572,0.687,0.564
-Punt FG% (best 2 waiver moves ignoring FG%),add Collin Gillespie / drop Jusuf Nurkic; add Tobias Harris / drop Dillon Brooks,5.298,4.758,0.710,0.475
-Punt FT% (best 2 waiver moves ignoring FT%),add Brook Lopez / drop Dillon Brooks; add Collin Gillespie / drop Jusuf Nurkic,5.247,4.772,0.696,0.272
-Punt TO (best 2 waiver moves ignoring TO),add Collin Gillespie / drop Dillon Brooks; add Tobias Harris / drop Jusuf Nurkic,5.298,4.758,0.710,0.547
+Current roster (no moves),,5.253,4.617,0.709,
+Balanced (best 2 waiver moves for all 9 cats),add Tobias Harris / drop Jusuf Nurkic; add Collin Gillespie / drop Dillon Brooks,5.419,4.812,0.751,
+Punt PTS (best 2 waiver moves ignoring PTS),add Collin Gillespie / drop Dillon Brooks; add Tobias Harris / drop Norman Powell,5.257,4.750,0.718,0.256
+Punt REB (best 2 waiver moves ignoring REB),add CJ McCollum / drop Jusuf Nurkic; add Collin Gillespie / drop Dillon Brooks,5.360,4.795,0.734,0.797
+Punt AST (best 2 waiver moves ignoring AST),add Brook Lopez / drop Jusuf Nurkic; add Tobias Harris / drop Davion Mitchell,5.214,4.553,0.707,0.244
+Punt STL (best 2 waiver moves ignoring STL),add Brook Lopez / drop Jusuf Nurkic; add CJ McCollum / drop Dillon Brooks,5.336,4.820,0.727,0.639
+Punt BLK (best 2 waiver moves ignoring BLK),add Collin Gillespie / drop Jusuf Nurkic; add Tobias Harris / drop Dillon Brooks,5.419,4.812,0.751,0.687
+Punt 3PM (best 2 waiver moves ignoring 3PM),add Tobias Harris / drop Dillon Brooks; add CJ McCollum / drop Jusuf Nurkic,5.393,4.812,0.743,0.693
+Punt FG% (best 2 waiver moves ignoring FG%),add Collin Gillespie / drop Jusuf Nurkic; add Tobias Harris / drop Dillon Brooks,5.419,4.812,0.751,0.503
+Punt FT% (best 2 waiver moves ignoring FT%),add Collin Gillespie / drop Dillon Brooks; add Brook Lopez / drop Jusuf Nurkic,5.377,4.826,0.739,0.283
+Punt TO (best 2 waiver moves ignoring TO),add Collin Gillespie / drop Dillon Brooks; add CJ McCollum / drop Jusuf Nurkic,5.360,4.795,0.734,0.536
