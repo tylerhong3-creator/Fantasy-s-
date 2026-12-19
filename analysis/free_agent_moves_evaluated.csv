@@ -1,61 +1,61 @@
 add,drop,reg_cats,po_cats,mwins,score,cats_up,cats_down,z_total,injury,gp,status,flags
-Tobias Harris,Jusuf Nurkic,1.025,0.328,0.261,2.008,"PTS, 3PM, FT%, TO","REB, AST, FG%",-1.225,ACTIVE,1,FREEAGENT,small sample (1 GP)
-Collin Gillespie,Jusuf Nurkic,0.794,0.325,0.168,1.769,"PTS, STL, 3PM, FT%, TO","REB, AST, BLK, FG%",-1.670,DAY_TO_DAY,25,FREEAGENT,day-to-day: 75% for rest of this week
-Brook Lopez,Jusuf Nurkic,0.562,0.358,0.130,1.636,"PTS, BLK, 3PM, FT%, TO","REB, AST, STL",-2.201,ACTIVE,24,FREEAGENT,
-CJ McCollum,Jusuf Nurkic,0.491,0.341,0.097,1.514,"PTS, 3PM, FT%, TO","REB, AST, FG%",-1.861,OUT,14,FREEAGENT,OUT: assumed back after week 10 (no date in data)
-Tristan da Silva,Jusuf Nurkic,0.412,0.186,0.071,0.970,"PTS, 3PM, FT%, TO","REB, AST, STL, BLK, FG%",-2.948,ACTIVE,22,FREEAGENT,
-Rui Hachimura,Jusuf Nurkic,0.123,0.196,0.018,0.712,"PTS, 3PM, FT%, TO","REB, AST, STL, BLK, FG%",-2.717,ACTIVE,21,FREEAGENT,
-Kris Dunn,Jusuf Nurkic,0.122,0.139,-0.009,0.538,"STL, 3PM, FT%, TO","REB, AST, BLK, FG%",-2.622,ACTIVE,24,WAIVERS,
-Derrick Jones Jr.,Jusuf Nurkic,-0.154,0.108,-0.059,0.171,"PTS, BLK, 3PM, FT%, TO","REB, AST",-2.400,ACTIVE,23,FREEAGENT,
-Ryan Rollins,Jusuf Nurkic,-0.044,0.054,-0.035,0.117,"PTS, 3PM, FT%, TO","REB, AST, BLK, FG%",-2.574,ACTIVE,25,FREEAGENT,
-Kelly Oubre Jr.,Jusuf Nurkic,-0.040,0.038,-0.039,0.072,"PTS, BLK, 3PM, FT%, TO","REB, AST, FG%",-2.043,ACTIVE,23,FREEAGENT,
-Tre Jones,Jusuf Nurkic,0.355,-0.097,0.006,0.063,"PTS, FT%, TO","REB, AST, BLK",-2.649,ACTIVE,25,FREEAGENT,
-Aday Mara,Jusuf Nurkic,-0.312,0.120,-0.050,0.048,"PTS, BLK, FG%, TO","REB, AST, STL, FT%",-3.887,ACTIVE,20,FREEAGENT,
-Zach Edey,Jusuf Nurkic,-0.647,0.225,-0.192,0.028,"PTS, BLK, FG%, FT%, TO","AST, STL, 3PM",-1.881,ACTIVE,21,FREEAGENT,
-DeMar DeRozan,Jusuf Nurkic,-0.128,0.050,-0.114,0.021,"PTS, FT%, TO","REB, AST, STL, BLK, FG%",-4.627,ACTIVE,21,FREEAGENT,
-Peyton Watson,Jusuf Nurkic,0.043,-0.050,0.023,-0.108,"PTS, BLK, 3PM, FT%, TO","REB, AST, STL, FG%",-2.944,ACTIVE,21,FREEAGENT,
-Dominick Barlow,Jusuf Nurkic,-0.010,-0.038,-0.020,-0.123,"PTS, BLK, FG%, FT%, TO","REB, AST, STL",-2.912,ACTIVE,9,FREEAGENT,
-Paul Reed,Jusuf Nurkic,-0.634,0.165,-0.175,-0.140,"PTS, BLK, FG%, FT%, TO","REB, AST",-1.746,OUT,21,FREEAGENT,OUT: assumed back after week 10 (no date in data)
-Maxime Raynaud,Jusuf Nurkic,-0.312,0.021,-0.114,-0.248,"PTS, FG%, FT%, TO","REB, AST, STL",-3.316,ACTIVE,4,FREEAGENT,small sample (4 GP)
-Jake LaRavia,Jusuf Nurkic,0.099,-0.120,0.006,-0.260,"STL, 3PM, FT%, TO","REB, AST, FG%",-3.018,ACTIVE,24,FREEAGENT,
-Jordan Goodwin,Jusuf Nurkic,-0.271,0.003,-0.089,-0.262,"STL, 3PM, FT%, TO","REB, AST, BLK, FG%",-2.870,ACTIVE,21,FREEAGENT,
-Alex Caruso,Jusuf Nurkic,-0.218,-0.032,-0.082,-0.313,"STL, 3PM, FT%, TO","REB, AST, FG%",-2.157,ACTIVE,19,FREEAGENT,
-Jamal Shead,Jusuf Nurkic,-0.231,-0.052,-0.097,-0.387,"PTS, AST, 3PM, FT%, TO","REB, BLK, FG%",-5.243,ACTIVE,25,FREEAGENT,
-Quentin Grimes,Jusuf Nurkic,0.100,-0.170,-0.015,-0.409,"PTS, 3PM, FT%, TO","REB, AST, STL, BLK, FG%",-3.618,ACTIVE,23,FREEAGENT,
-Jalen Williams,Jusuf Nurkic,-0.486,0.024,-0.165,-0.415,"PTS, FT%, TO","REB, AST, STL, BLK, FG%",0.196,OUT,3,FREEAGENT,OUT: assumed back after week 10 (no date in data); small sample (3 GP)
-Nic Claxton,Jusuf Nurkic,-0.150,-0.120,-0.061,-0.510,"PTS, BLK, FG%, FT%, TO","REB, AST, STL",-3.489,ACTIVE,15,FREEAGENT,
-Sam Hauser,Dillon Brooks,-0.449,-0.021,-0.107,-0.512,"BLK, TO","PTS, AST, FG%",-3.688,ACTIVE,26,FREEAGENT,
-Justin Champagnie,Jusuf Nurkic,-0.641,-0.008,-0.220,-0.666,"3PM, FT%, TO","REB, AST, STL",-2.738,OUT,4,FREEAGENT,OUT: assumed back after week 10 (no date in data); small sample (4 GP)
-Tari Eason,Jusuf Nurkic,-0.202,-0.172,-0.049,-0.719,"PTS, BLK, 3PM, FT%, TO","REB, AST, FG%",-2.308,ACTIVE,26,FREEAGENT,
-Isaiah Stewart,Jusuf Nurkic,-0.862,0.045,-0.260,-0.727,"PTS, BLK, 3PM, FG%, FT%, TO","REB, AST, STL",-3.771,ACTIVE,21,FREEAGENT,
-Isaiah Jackson,Jusuf Nurkic,-0.687,-0.040,-0.207,-0.806,"BLK, FG%, FT%, TO","REB, AST, STL",-3.527,ACTIVE,23,FREEAGENT,
-Kevin Huerter,Jusuf Nurkic,-0.596,-0.072,-0.187,-0.813,"PTS, BLK, 3PM, FT%, TO","REB, AST, STL, FG%",-4.053,ACTIVE,24,FREEAGENT,
-Brayden Burries,Jusuf Nurkic,-0.572,-0.083,-0.182,-0.820,"PTS, 3PM, FT%, TO","REB, AST, BLK, FG%",-3.918,ACTIVE,27,FREEAGENT,
-Naji Marshall,Jusuf Nurkic,-0.565,-0.091,-0.179,-0.839,"PTS, STL, 3PM, FT%, TO","REB, AST, BLK, FG%",-3.925,ACTIVE,21,FREEAGENT,
-Oso Ighodaro,Jusuf Nurkic,-0.783,-0.040,-0.187,-0.902,"BLK, FG%, TO","REB, AST, STL, FT%",-5.672,ACTIVE,23,FREEAGENT,
-Ja'Kobe Walter,Jusuf Nurkic,-0.555,-0.127,-0.170,-0.937,"PTS, 3PM, FT%, TO","REB, AST, BLK, FG%",-3.664,ACTIVE,25,FREEAGENT,
-De'Anthony Melton,Jusuf Nurkic,-0.642,-0.107,-0.211,-0.963,"PTS, STL, 3PM, FT%, TO","REB, AST, FG%",-1.962,ACTIVE,24,FREEAGENT,
-T.J. McConnell,Jusuf Nurkic,-0.483,-0.162,-0.194,-0.970,"PTS, FT%, TO","REB, AST, BLK",-3.872,ACTIVE,12,FREEAGENT,
-Jerami Grant,Jusuf Nurkic,-0.864,-0.051,-0.274,-1.018,"PTS, BLK, 3PM, FT%, TO","REB, AST, STL, FG%",-3.952,ACTIVE,17,FREEAGENT,
-Zaccharie Risacher,Jusuf Nurkic,-0.740,-0.102,-0.201,-1.046,"PTS, BLK, 3PM, FT%, TO","REB, AST, FG%",-3.659,ACTIVE,24,FREEAGENT,
-Yves Missi,Jusuf Nurkic,-0.906,-0.060,-0.215,-1.085,"BLK, TO","PTS, REB, AST, STL",-4.644,ACTIVE,15,FREEAGENT,
-Andrew Wiggins,Jusuf Nurkic,-0.417,-0.232,-0.167,-1.113,"PTS, BLK, 3PM, FT%, TO","REB, AST, STL, FG%",-2.822,ACTIVE,25,FREEAGENT,
-Javon Small,Jusuf Nurkic,-0.861,-0.095,-0.289,-1.146,"PTS, 3PM, FT%, TO","REB, AST, STL, BLK, FG%",-4.479,ACTIVE,19,FREEAGENT,
-Meleek Thomas,Dillon Brooks,-0.400,-0.253,-0.099,-1.158,"STL, TO","PTS, REB, AST, 3PM",-2.374,ACTIVE,20,FREEAGENT,
-Precious Achiuwa,Jusuf Nurkic,-0.748,-0.138,-0.197,-1.161,"PTS, BLK, TO","REB, AST",-4.240,ACTIVE,21,FREEAGENT,
-Pelle Larsson,Jusuf Nurkic,-0.416,-0.256,-0.185,-1.184,"PTS, 3PM, FT%, TO","REB, AST, BLK",-3.336,ACTIVE,21,FREEAGENT,
-Ryan Kalkbrenner,Jusuf Nurkic,-0.999,-0.062,-0.275,-1.184,"BLK, FG%, FT%, TO","PTS, REB, AST, STL",-4.035,ACTIVE,23,FREEAGENT,
-Sandro Mamukelashvili,Jusuf Nurkic,-0.400,-0.275,-0.135,-1.226,"PTS, 3PM, FT%, TO","REB, AST, STL, FG%",-3.544,ACTIVE,25,FREEAGENT,
-Jaylen Wells,Jusuf Nurkic,-0.981,-0.116,-0.307,-1.328,"PTS, 3PM, FT%, TO","REB, AST, STL, BLK, FG%",-3.951,ACTIVE,27,FREEAGENT,
-Jaxson Hayes,Jusuf Nurkic,-0.670,-0.226,-0.213,-1.349,"BLK, FG%, FT%, TO","REB, AST, STL, 3PM",-3.067,ACTIVE,23,FREEAGENT,
-Aaron Nesmith,Jusuf Nurkic,-0.762,-0.236,-0.240,-1.470,"PTS, 3PM, FT%, TO","REB, AST, STL, BLK, FG%",-3.668,ACTIVE,22,FREEAGENT,
-Jared McCain,Jusuf Nurkic,-0.798,-0.254,-0.238,-1.559,"PTS, 3PM, FT%, TO","REB, AST, STL, BLK, FG%",-3.895,ACTIVE,25,WAIVERS,
-Leaky Black,Dillon Brooks,-0.916,-0.226,-0.219,-1.593,"STL, BLK, TO","PTS, AST, 3PM, FG%",-3.202,ACTIVE,20,FREEAGENT,
-Draymond Green,Jusuf Nurkic,-0.998,-0.221,-0.295,-1.661,"3PM, FT%","PTS, REB, STL, FG%",-4.243,ACTIVE,20,FREEAGENT,
-De'Andre Hunter,Jusuf Nurkic,-0.886,-0.261,-0.259,-1.670,"PTS, 3PM, FT%, TO","REB, AST, STL, BLK, FG%",-4.171,ACTIVE,22,FREEAGENT,
-Luguentz Dort,Dillon Brooks,-0.739,-0.317,-0.158,-1.691,"STL, BLK, TO","PTS, AST, 3PM, FG%",-4.111,ACTIVE,23,FREEAGENT,
-Robert Williams III,Jusuf Nurkic,-0.865,-0.284,-0.253,-1.717,"BLK, FG%, FT%, TO","PTS, REB, AST, STL, 3PM",-2.441,ACTIVE,19,FREEAGENT,
-Brice Sensabaugh,Jusuf Nurkic,-0.824,-0.340,-0.253,-1.845,"PTS, 3PM, FT%, TO","REB, AST, STL, BLK, FG%",-4.187,ACTIVE,27,FREEAGENT,
-Bennett Stirtz,Dillon Brooks,-0.950,-0.339,-0.262,-1.965,TO,"PTS, REB, AST, 3PM",-3.941,ACTIVE,25,FREEAGENT,
-Egor Demin,Jusuf Nurkic,-0.796,-0.395,-0.262,-1.981,"PTS, 3PM, FT%, TO","REB, AST, STL, BLK, FG%",-4.586,ACTIVE,19,FREEAGENT,
-Matisse Thybulle,Dillon Brooks,-0.915,-0.360,-0.222,-1.994,"STL, BLK, TO","PTS, REB, AST, 3PM",-0.493,ACTIVE,25,FREEAGENT,
+Collin Gillespie,Quentin Grimes,0.681,0.518,0.184,2.236,"AST, STL, 3PM","PTS, BLK, FG%",-1.661,DAY_TO_DAY,25,FREEAGENT,day-to-day: 75% for rest of this week
+Tobias Harris,Quentin Grimes,0.718,0.454,0.214,2.081,"REB, STL, BLK, FT%, TO","AST, 3PM",-1.113,ACTIVE,3,FREEAGENT,small sample (3 GP)
+Brook Lopez,Quentin Grimes,0.296,0.470,0.106,1.707,"REB, BLK, FG%, TO","PTS, AST, STL, 3PM",-2.333,ACTIVE,26,FREEAGENT,
+Neemias Queta,Quentin Grimes,-0.180,0.485,0.004,1.277,"REB, BLK, FG%, TO","PTS, AST, STL, 3PM, FT%",-2.659,DAY_TO_DAY,26,WAIVERS,day-to-day: 75% for rest of this week
+Cameron Johnson,Quentin Grimes,-0.048,0.327,-0.027,0.933,"STL, TO","PTS, AST",-1.990,ACTIVE,22,WAIVERS,
+Collin Murray-Boyles,Quentin Grimes,-0.043,0.324,0.026,0.930,"REB, STL, BLK, FG%, TO","PTS, AST, 3PM, FT%",-1.628,ACTIVE,21,FREEAGENT,
+Rui Hachimura,Quentin Grimes,-0.153,0.355,-0.018,0.911,"REB, FG%, TO","AST, FT%",-2.737,DAY_TO_DAY,22,FREEAGENT,day-to-day: 75% for rest of this week
+CJ McCollum,Quentin Grimes,-0.287,0.258,-0.075,0.487,"BLK, TO","REB, 3PM, FG%",-1.835,OUT,14,FREEAGENT,OUT: assumed back after week 10 (no date in data)
+Ryan Rollins,Quentin Grimes,-0.196,0.220,-0.035,0.464,"AST, STL","PTS, 3PM, FG%, TO",-2.540,ACTIVE,27,FREEAGENT,
+Kelly Oubre Jr.,Quentin Grimes,-0.211,0.200,-0.042,0.388,"STL, BLK, FG%, TO","PTS, AST, 3PM, FT%",-1.925,ACTIVE,25,WAIVERS,
+Kris Dunn,Quentin Grimes,-0.319,0.215,-0.102,0.327,"AST, STL, TO","PTS, 3PM",-2.923,DAY_TO_DAY,25,FREEAGENT,day-to-day: 75% for rest of this week
+Tre Jones,Quentin Grimes,0.204,0.035,0.005,0.308,"AST, STL, FG%, FT%, TO","PTS, REB, BLK, 3PM",-2.521,ACTIVE,27,FREEAGENT,
+Derrick Jones Jr.,Quentin Grimes,-0.417,0.227,-0.101,0.263,"STL, BLK, FG%, TO","PTS, AST, 3PM, FT%",-2.517,DAY_TO_DAY,24,FREEAGENT,day-to-day: 75% for rest of this week
+DeMar DeRozan,Quentin Grimes,-0.341,0.199,-0.136,0.256,"PTS, FT%, TO","REB, 3PM",-4.400,ACTIVE,23,FREEAGENT,
+Jordan Goodwin,Quentin Grimes,-0.383,0.171,-0.066,0.131,"REB, STL, TO","PTS, AST, BLK, 3PM, FG%, FT%",-2.832,ACTIVE,23,FREEAGENT,
+Paul Reed,Quentin Grimes,-0.779,0.272,-0.179,0.037,"REB, STL, BLK, FG%, TO","PTS, AST, 3PM, FT%",-1.695,OUT,21,FREEAGENT,OUT: assumed back after week 10 (no date in data)
+Zach Edey,Quentin Grimes,-0.839,0.279,-0.202,-0.001,"REB, BLK, FG%, TO","PTS, AST, STL, 3PM",-1.862,ACTIVE,23,FREEAGENT,
+Jake LaRavia,Quentin Grimes,-0.052,0.015,0.008,-0.008,"REB, STL, BLK, TO","PTS, AST, 3PM, FT%",-2.995,ACTIVE,26,FREEAGENT,
+Sam Hauser,Quentin Grimes,-0.554,0.181,-0.116,-0.010,"3PM, TO","PTS, AST, STL",-3.650,ACTIVE,28,FREEAGENT,
+Brayden Burries,Quentin Grimes,-0.483,0.142,-0.118,-0.056,"REB, STL, TO","PTS, BLK, 3PM",-3.295,ACTIVE,29,FREEAGENT,
+Tari Eason,Quentin Grimes,-0.160,0.022,-0.010,-0.093,"REB, STL, BLK, TO","PTS, AST, 3PM",-1.809,ACTIVE,28,FREEAGENT,
+Peyton Watson,Quentin Grimes,-0.241,0.043,-0.010,-0.114,"REB, BLK, TO","PTS, AST, 3PM, FT%",-3.057,ACTIVE,24,FREEAGENT,
+Jamal Shead,Quentin Grimes,-0.443,0.084,-0.116,-0.191,"AST, STL","PTS, REB, 3PM, FG%",-5.216,ACTIVE,27,FREEAGENT,
+Alex Caruso,Quentin Grimes,-0.486,0.094,-0.111,-0.204,"STL, BLK, TO","PTS, AST, 3PM",-2.265,DAY_TO_DAY,20,FREEAGENT,day-to-day: 75% for rest of this week
+Jalen Williams,Quentin Grimes,-0.671,0.148,-0.180,-0.225,TO,"PTS, 3PM",0.222,OUT,3,FREEAGENT,OUT: assumed back after week 10 (no date in data); small sample (3 GP)
+Ja'Kobe Walter,Quentin Grimes,-0.506,0.087,-0.102,-0.245,"STL, TO","PTS, AST, FG%",-3.474,ACTIVE,27,FREEAGENT,
+Kevin Huerter,Quentin Grimes,-0.636,0.103,-0.153,-0.326,"BLK, TO","PTS, AST, 3PM",-3.823,ACTIVE,26,FREEAGENT,
+Justin Champagnie,Quentin Grimes,-0.813,0.121,-0.226,-0.449,"REB, BLK, FG%, TO","PTS, AST, STL, 3PM",-2.665,OUT,4,FREEAGENT,OUT: assumed back after week 10 (no date in data); small sample (4 GP)
+Nic Claxton,Quentin Grimes,-0.356,-0.036,-0.073,-0.463,"REB, BLK, FG%, TO","PTS, AST, STL, 3PM, FT%",-3.419,ACTIVE,17,FREEAGENT,
+Naji Marshall,Quentin Grimes,-0.719,0.082,-0.186,-0.473,"STL, TO","PTS, BLK, 3PM",-3.593,ACTIVE,23,FREEAGENT,
+Maxime Raynaud,Quentin Grimes,-0.739,0.043,-0.188,-0.609,"REB, FG%, TO","PTS, AST, STL, 3PM",-3.722,ACTIVE,6,FREEAGENT,
+Precious Achiuwa,Quentin Grimes,-0.730,0.028,-0.146,-0.647,"REB, STL, BLK, FG%, TO","PTS, AST, 3PM, FT%",-3.866,ACTIVE,23,FREEAGENT,
+De'Anthony Melton,Quentin Grimes,-0.827,0.053,-0.213,-0.668,"STL, BLK, TO","PTS, AST, 3PM, FG%",-1.967,DAY_TO_DAY,24,FREEAGENT,day-to-day: 75% for rest of this week
+Jerami Grant,Quentin Grimes,-0.966,0.092,-0.250,-0.690,"BLK, TO","REB, AST, STL",-4.051,ACTIVE,19,FREEAGENT,
+Isaiah Stewart,Quentin Grimes,-1.077,0.116,-0.265,-0.728,"REB, BLK, FG%, TO","PTS, AST, STL, 3PM",-3.896,ACTIVE,23,FREEAGENT,
+Zaccharie Risacher,Quentin Grimes,-0.914,0.053,-0.208,-0.756,"REB, STL, BLK, TO","PTS, AST, 3PM, FT%",-3.527,ACTIVE,26,FREEAGENT,
+Oso Ighodaro,Quentin Grimes,-0.981,0.059,-0.200,-0.804,"REB, BLK, FG%, TO","PTS, 3PM, FT%",-5.393,ACTIVE,25,FREEAGENT,
+Javon Small,Quentin Grimes,-1.042,0.048,-0.293,-0.899,"AST, TO","PTS, REB, STL, BLK, 3PM",-4.526,ACTIVE,21,FREEAGENT,
+Isaiah Jackson,Quentin Grimes,-0.996,0.020,-0.240,-0.936,"REB, BLK, FG%, TO","PTS, AST, 3PM, FT%",-3.698,DAY_TO_DAY,25,FREEAGENT,day-to-day: 75% for rest of this week
+Ryan Kalkbrenner,Quentin Grimes,-1.107,0.057,-0.258,-0.936,"REB, BLK, FG%, TO","PTS, AST, STL, 3PM",-3.864,ACTIVE,25,FREEAGENT,
+T.J. McConnell,Quentin Grimes,-0.807,-0.045,-0.244,-0.942,"AST, STL, FG%, TO","PTS, REB, 3PM",-3.805,ACTIVE,14,FREEAGENT,
+Pelle Larsson,Quentin Grimes,-0.611,-0.131,-0.191,-1.003,"FG%, FT%","PTS, BLK, 3PM",-3.494,ACTIVE,23,FREEAGENT,
+Andrew Wiggins,Quentin Grimes,-0.629,-0.129,-0.170,-1.015,"BLK, TO","PTS, AST, 3PM, FG%",-3.019,DAY_TO_DAY,26,FREEAGENT,day-to-day: 75% for rest of this week
+Keaton Wagler,Quentin Grimes,-0.954,-0.022,-0.254,-1.020,FT%,"BLK, 3PM, FG%",-4.856,ACTIVE,26,FREEAGENT,
+Meleek Thomas,Quentin Grimes,-0.637,-0.128,-0.150,-1.020,"STL, FG%, TO","PTS, REB, AST, BLK",-2.852,ACTIVE,23,FREEAGENT,
+Yves Missi,Quentin Grimes,-1.087,0.007,-0.220,-1.066,"REB, BLK, FG%, TO","PTS, AST, STL, 3PM, FT%",-4.568,ACTIVE,17,FREEAGENT,
+Jaylen Wells,Quentin Grimes,-1.149,0.009,-0.293,-1.121,TO,"PTS, AST, STL, BLK",-4.209,ACTIVE,29,FREEAGENT,
+Aaron Nesmith,Quentin Grimes,-0.949,-0.067,-0.248,-1.149,"FT%, TO","PTS, AST, STL, 3PM, FG%",-3.555,ACTIVE,24,WAIVERS,
+Jalen Slawson,Quentin Grimes,-0.992,-0.054,-0.248,-1.155,"STL, BLK, TO","PTS, AST, 3PM, FT%",-3.480,ACTIVE,24,FREEAGENT,
+Sandro Mamukelashvili,Quentin Grimes,-0.668,-0.172,-0.160,-1.184,"REB, BLK, TO","PTS, AST, STL, 3PM",-3.773,ACTIVE,27,FREEAGENT,
+De'Andre Hunter,Quentin Grimes,-0.926,-0.092,-0.222,-1.201,"REB, TO","AST, STL, FG%",-4.135,ACTIVE,24,FREEAGENT,
+Brice Sensabaugh,Quentin Grimes,-0.815,-0.147,-0.207,-1.255,TO,"AST, STL",-4.010,ACTIVE,29,FREEAGENT,
+Leaky Black,Quentin Grimes,-0.984,-0.124,-0.247,-1.356,"STL, BLK, TO","PTS, AST, 3PM, FG%",-3.303,ACTIVE,22,FREEAGENT,
+Danny Wolf,Quentin Grimes,-0.906,-0.151,-0.224,-1.360,"REB, BLK, TO","PTS, AST, STL",-4.445,ACTIVE,22,FREEAGENT,
+Luguentz Dort,Quentin Grimes,-0.977,-0.136,-0.216,-1.385,"STL, TO","PTS, AST, 3PM, FG%",-4.071,ACTIVE,24,FREEAGENT,
+Kingston Flemings,Quentin Grimes,-1.032,-0.137,-0.271,-1.444,AST,"PTS, 3PM, TO",-5.030,ACTIVE,22,FREEAGENT,
+Jaxson Hayes,Quentin Grimes,-1.031,-0.189,-0.264,-1.599,"REB, BLK, FG%, TO","PTS, AST, STL, 3PM, FT%",-3.471,ACTIVE,25,FREEAGENT,
+Egor Demin,Quentin Grimes,-0.936,-0.227,-0.254,-1.618,FT%,"PTS, REB, FG%, TO",-4.559,DAY_TO_DAY,20,FREEAGENT,day-to-day: 75% for rest of this week
+Draymond Green,Quentin Grimes,-1.344,-0.121,-0.352,-1.708,"REB, AST, BLK","PTS, 3PM, FT%, TO",-4.357,DAY_TO_DAY,21,FREEAGENT,day-to-day: 75% for rest of this week
+Matisse Thybulle,Quentin Grimes,-1.162,-0.262,-0.279,-1.948,"STL, BLK, TO","PTS, REB, AST, 3PM",-0.769,DAY_TO_DAY,27,FREEAGENT,day-to-day: 75% for rest of this week

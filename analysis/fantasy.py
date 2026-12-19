@@ -83,11 +83,22 @@ class Data:
         return None
 
     def current_partial(self):
-        """Category totals already banked in the in-progress week, per team."""
+        """Category totals already banked in the in-progress week, per team.
+        ESPN's in-progress matchup totals can lag the box scores (some stats update,
+        others don't); the counted game logs (counts_for_team == 1) sum exactly to them
+        for completed weeks, so use the logs whenever any stat in them is further along."""
         m = self.matchups[(self.matchups.matchup_period == self.cur_mp)]
+        lg = self.logs[(self.logs.matchup_period == self.cur_mp) & (self.logs.counts_for_team == 1)]
+        lg = lg.groupby('fantasy_team_id')[STATS].sum()
         out = {}
         for _, r in m.iterrows():
-            out[int(r.fantasy_team_id)] = np.array([r[s] for s in STATS], dtype=float)
+            tid = int(r.fantasy_team_id)
+            v = np.array([r[s] for s in STATS], dtype=float)
+            if tid in lg.index:
+                lv = lg.loc[tid, STATS].to_numpy(dtype=float)
+                if (lv > v).any():
+                    v = lv
+            out[tid] = v
         return out
 
 

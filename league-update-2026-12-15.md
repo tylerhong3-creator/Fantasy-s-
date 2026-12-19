@@ -84,3 +84,37 @@ Playoff categories, keep → trade:
 Bye odds don't change (83-86%). The trade also slightly lowers Andy's playoff odds (−3 to −6 points), so it doesn't help a rival.
 
 **Verdict:** About even. Nembhard wins you AST but costs you TO, PTS and 3PM in roughly equal measure. It only breaks even if Haliburton is out about 6+ weeks and Nembhard returns to last season's line. Pritchard is hot right now (19.0 ppg, .571 FG over the last 15 days) and has 11 playoff games to Nembhard's 10.
+
+## Dec 19: last two days of week 9 vs SS (Dec 18 export)
+
+**Fix:** ESPN's in-progress matchup totals in this export were stale (LK 367 PTS vs the real 548). `Data.current_partial` now uses the counted game logs whenever they're further along. Every model run since the week started had been seeing stale banked totals.
+
+**State after Friday:** 5-4.
+
+| Category | LK | SS | Outlook |
+|---|---|---|---|
+| PTS | 548 | 594 | swing |
+| STL | 28 | 35 | swing |
+| TO | 75 | 77 | swing |
+| REB, AST, 3PM | | | locks |
+| BLK | 20 | 19 | ~80% |
+| FG%, FT% | | | likely lost |
+
+**Games left:**
+- Saturday: SS has just 2 games (Carter, da Silva). LK has 5 (Luka, Clingan, Daniels, Grimes, Powell).
+- Sunday: SS fills ~10 slots. LK has 8 players with games.
+
+**Model, win probability:**
+
+| Plan | Win % |
+|---|---|
+| Grimes Saturday, then nothing | 64% |
+| Grimes Saturday → Tobias Harris Sunday | 70.5% |
+| Grimes Saturday → Brook Lopez or Peyton Watson Sunday | 70% |
+| Grimes Saturday → Collin Gillespie Sunday (DTD) | 68% |
+| Thybulle (DTD) Saturday → Harris Sunday | 72% |
+| Dort both days | 70% |
+
+Oubre is on waivers, so he can't be added.
+
+**Plan:** Start all five Saturday players. Clingan and Daniels were on the bench Friday. On Sunday morning, drop Grimes and add Harris. For the rest of the season, Gillespie (12 playoff games) and Harris are the model's top free-agent adds.

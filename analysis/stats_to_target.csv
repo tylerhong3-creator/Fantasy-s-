@@ -1,10 +1,10 @@
 category,boost,extra_cats_per_reg_week,extra_cats_per_playoff_week,extra_matchup_wins_ros,score_gain
-AST,+6.9 AST per week,0.099,0.096,0.251,1.847
-PTS,+19.9 PTS per week,0.091,0.093,0.228,1.748
-BLK,+1.7 BLK per week,0.062,0.072,0.163,1.268
-TO,-2.7 TO per week,0.064,0.064,0.152,1.212
-REB,+8.4 REB per week,0.037,0.070,0.108,1.004
-FG%,+2.3 extra made FG on the same attempts per week,0.050,0.056,0.118,0.997
-3PM,+3.3 3PM per week,0.050,0.047,0.131,0.925
-FT%,+1.1 extra made FT on the same attempts per week,0.044,0.047,0.089,0.863
-STL,+1.2 STL per week,0.041,0.042,0.106,0.783
+AST,+7.0 AST per week,0.099,0.098,0.232,1.874
+PTS,+19.8 PTS per week,0.088,0.098,0.217,1.754
+REB,+8.5 REB per week,0.060,0.079,0.165,1.313
+BLK,+1.7 BLK per week,0.065,0.071,0.163,1.293
+TO,-2.7 TO per week,0.065,0.065,0.151,1.234
+3PM,+3.4 3PM per week,0.054,0.053,0.144,1.022
+FG%,+2.3 extra made FG on the same attempts per week,0.051,0.056,0.117,1.016
+FT%,+1.1 extra made FT on the same attempts per week,0.050,0.051,0.101,0.958
+STL,+1.2 STL per week,0.043,0.044,0.107,0.825
