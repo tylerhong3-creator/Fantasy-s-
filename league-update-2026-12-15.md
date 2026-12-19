@@ -54,3 +54,33 @@
 | OG + Pritchard | Devin Booker | John (NYX2) | 36% |
 
 The OG + Powell deal uses Powell while he's coming off a 34-point game.
+
+## Update Dec 19: Kawhi out until at least the All-Star break; Nembhard-for-Pritchard offer
+
+**Kawhi.** He's now expected out at least until the All-Star break (period 18). Keep him in the IR slot, where he costs no active spot, so no one has to be cut "when he returns." He still matters for the title: the model gives 26% title odds if he never returns and about 52% if he's back around period 19 at reduced availability. Plan the regular season without him, but don't drop him.
+
+**Offer: Andrew Nembhard (76Er) for Payton Pritchard.** Haliburton re-aggravated his left hamstring and will miss extended time.
+
+Model (`analysis/nembhard_trade.py`, Dec 15 export):
+
+| Scenario | Regular-season cats, keep → trade | Playoff cats/wk, keep → trade |
+|---|---|---|
+| Hali back now, Nembhard at model rates | 57.81 → 57.52 | 4.62 → 4.55 |
+| Hali out through P13 (mid-Jan), model rates | 58.74 → 58.34 | same |
+| Hali out through P13, Nembhard at 2025-26 line (16.9/7.7, .442) | 58.74 → 58.62 | same |
+| Hali out through P15 (end of Jan), 2025-26 line | 58.74 → 58.78 | same |
+
+Playoff categories, keep → trade:
+
+| Category | Keep | Trade |
+|---|---|---|
+| AST | 51% | 60% |
+| TO | 59% | 53% |
+| PTS | 28% | 24% |
+| 3PM | 71% | 68% |
+| FG% | 50% | 50% |
+| FT% | 25% | 24% |
+
+Bye odds don't change (83-86%). The trade also slightly lowers Andy's playoff odds (−3 to −6 points), so it doesn't help a rival.
+
+**Verdict:** About even. Nembhard wins you AST but costs you TO, PTS and 3PM in roughly equal measure. It only breaks even if Haliburton is out about 6+ weeks and Nembhard returns to last season's line. Pritchard is hot right now (19.0 ppg, .571 FG over the last 15 days) and has 11 playoff games to Nembhard's 10.
